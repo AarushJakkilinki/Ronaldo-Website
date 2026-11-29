@@ -11,10 +11,21 @@
 </head>
 <body>
 
+
+    <nav>
+        <a href="#about">Journey</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#records">Records</a>
+        <div id="clock"></div>
+    </nav>
+
   <header class="hero">
     <div class="hero-content">
       <span class="badge">CR7 - THE LEGACY</span>
       <h1>CRISTIANO RONALDO</h1>
+
+
+      <img src="https://tse3.mm.bing.net/th/id/OIP.lShdSNli57AbvBx2vrCXkQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cristiano Ronaldo" class="ronaldo-img" alt="Cristiano Ronaldo" class="ronaldo-img">
       <p>From the streets of Madeira to the biggest clubs in world football. Explore the clubs, milestones, and records of the greatest player to ever grace the pitch.</p>
       <a href="#timeline" class="btn">Explore His Career</a>
     </div>
@@ -98,5 +109,14 @@
     <p>Cristiano Ronaldo Career Tribute • Built for Hack Club Vibes</p>
   </footer>
 
+
+
+  <script>
+        function changeClock(){
+            document.getElementById("clock").textContent = new Date().toLocaleTimeString();
+        }
+        changeClock();
+        setInterval(changeClock,1000);
+  </script>
 </body>
 </html>
